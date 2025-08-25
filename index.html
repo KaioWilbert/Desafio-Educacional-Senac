@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Desafio Educacional Senac</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div style="text-align:center;">
+    <h1>Desafio Educacional Senac</h1>
+
+    <!-- Formulário de Login -->
+    <div id="loginForm" style="margin-bottom: 20px;">
+      <h2>Login do Usuário</h2>
+      <input type="text" id="nome" placeholder="Nome completo" required /><br /><br />
+      <input type="tel" id="telefone" placeholder="Telefone" required /><br /><br />
+      <input type="email" id="email" placeholder="E-mail" required /><br /><br />
+      <button id="loginBtn">Começar Jogo</button>
+    </div>
+  </div>
+
+  <!-- HUD do jogo -->
+  <div id="scoreboard">Pontos: <span id="score">0</span></div>
+  <div id="gameCanvas"></div>
+  <div id="lixeira">🧑🏼‍🎓</div>
+  <div id="message"></div>
+  <div id="userDisplay" style="position: fixed; top: 10px; right: 10px; font-weight: bold; display: none;"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
